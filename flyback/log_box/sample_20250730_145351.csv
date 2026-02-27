@@ -1,0 +1,701 @@
+Package: agnostics
+Version: 0.20
+Architecture: armhf
+Maintainer: Simon Long <simon@raspberrypi.com>
+Installed-Size: 109
+Depends: libc6 (>= 2.34), libglib2.0-0 (>= 2.35.9), libgtk-3-0 (>= 3.24), mousepad, fio
+Homepage: http://raspberrypi.com/
+Priority: optional
+Section: admin
+Filename: pool/main/a/agnostics/agnostics_0.20_armhf.deb
+Size: 30428
+SHA512: bf51be35f33cd4271c4f10ea90d9d681b13f6d519fcb4bbb8cb6ffbe304e0ae8fadb562d9fe933fb903f0b4359a982ae4fcb30308759b05bcefce8d66f00bb2a
+SHA256: f74727a0dea126b73a8da06575e8a3afd067122333115f7a7cf55593f758eb8f
+SHA1: 632b888c76f0245026a765cafe1ffc5d4602d894
+MD5sum: 2daf68f595ccf3dfac6d6aab3361c1ed
+Description: Raspberry Pi Diagnostics
+ Extensible diagnostics package to test Raspberry Pi hardware
+
+Package: agnostics-dbgsym
+Source: agnostics
+Version: 0.20
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Simon Long <simon@raspberrypi.com>
+Installed-Size: 34
+Depends: agnostics (= 0.20)
+Priority: optional
+Section: debug
+Filename: pool/main/a/agnostics/agnostics-dbgsym_0.20_armhf.deb
+Size: 18964
+SHA512: ba43276e0da717c9239422fb6cece46ea8ceedec6f749484fb12160d6250e81080c1a90a36b744c4f490053a16eec674ba24b64ddb76301c65c3885d0aac891e
+SHA256: 96f47e0b3f703c8c6255c321befaec69b1c5465bf772a265c03996573b76d5e6
+SHA1: f534d854015f34b9ccdcd03aa6e814d81c5987af
+MD5sum: 9208e5a3b22584c133c8c7c3a8c56b8c
+Description: debug symbols for agnostics
+Build-Ids: 146fc30dd64d326db179e68c601a7b9d00f2371b
+
+Package: alacarte
+Version: 3.44.2-1+rpt1
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 528
+Depends: python3:any, gnome-menus (>= 3.5.3), python3-gi, gir1.2-gtk-3.0, gir1.2-gmenu-3.0 (>= 3.5.3), gir1.2-glib-2.0, gir1.2-gdkpixbuf-2.0
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/GNOME/alacarte
+Priority: optional
+Section: utils
+Filename: pool/main/a/alacarte/alacarte_3.44.2-1+rpt1_all.deb
+Size: 78228
+SHA256: 71cb6e72952a6e4edc42a2cc390ce653aba2a3c89080dd3815f991e7898d2b20
+SHA1: fe153c2061df5ab906627c71795a87407d25a445
+MD5sum: 1b8c64dec779663a0c37323e7e5ea5c0
+Description: easy GNOME menu editing tool
+ Alacarte is an easy-to-use menu editor for GNOME that can add
+ and edit new entries and menus. It works with the freedesktop.org
+ menu specification and should work with any desktop environment
+ that uses the spec.
+
+Package: alsa-utils
+Version: 1.2.8-1+rpt1
+Architecture: armhf
+Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
+Installed-Size: 2241
+Depends: kmod (>= 17-1~), lsb-base (>= 3.0-9), libasound2 (>= 1.2.6.1), libatopology2 (>= 1.2.2), libc6 (>= 2.34), libfftw3-single3 (>= 3.3.10), libncursesw6 (>= 6), libsamplerate0 (>= 0.1.7), libtinfo6 (>= 6)
+Suggests: dialog
+Provides: audio-mixer
+Multi-Arch: foreign
+Homepage: https://www.alsa-project.org/
+Priority: optional
+Section: sound
+Filename: pool/main/a/alsa-utils/alsa-utils_1.2.8-1+rpt1_armhf.deb
+Size: 1056916
+SHA256: 7f06e0954967322ec75836609e20b0a22b59ce300e013303bd34671c806c3987
+SHA1: c53f277a1b027d3f05ff7a2baec89acac02479bd
+MD5sum: 19f6d141fbc9555ea36f129a7df88591
+Description: Utilities for configuring and using ALSA
+ Included tools:
+  - alsactl: advanced controls for ALSA sound drivers
+  - alsaloop: create loopbacks between PCM capture and playback devices
+  - alsamixer: curses mixer
+  - alsaucm: alsa use case manager
+  - amixer: command line mixer
+  - amidi: read from and write to ALSA RawMIDI ports
+  - aplay, arecord: command line playback and recording
+  - aplaymidi, arecordmidi: command line MIDI playback and recording
+  - aconnect, aseqnet, aseqdump: command line MIDI sequencer control
+  - iecset: set or dump IEC958 status bits
+  - speaker-test: speaker test tone generator
+ .
+ ALSA is the Advanced Linux Sound Architecture.
+
+Package: alsa-utils-dbgsym
+Source: alsa-utils
+Version: 1.2.8-1+rpt1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
+Installed-Size: 944
+Depends: alsa-utils (= 1.2.8-1+rpt1)
+Priority: optional
+Section: debug
+Filename: pool/main/a/alsa-utils/alsa-utils-dbgsym_1.2.8-1+rpt1_armhf.deb
+Size: 736404
+SHA256: da14b4aeb42d4f74ac36bdd9aa20e00c1feb9aeb1707dece4538e2745befcc61
+SHA1: 21aad088e1cc3050c13c01bfd57eaa0569632667
+MD5sum: 0e16a3dd17648766e9c8da678f6088c8
+Description: debug symbols for alsa-utils
+Build-Ids: 0ded6c787dd65c11e7becb0a659ec584dc361330 1d4b992a5bd468f1e3cbe97179a756b19ff539a4 395f1c2b68a011ebd400ca48b7640db985c7d2fe 3af016cc1efcd43c6f1836d30ed60889f3383ee7 40d4ca90ea0c2d9411d8f7fa3329fc8c2eb33778 412432d9fbfbaf28ca8cac1eed3d6755e57cd9ce 44e954a5a7f1f181c25944f73202bcc5b5922088 554705dc5c566f768d1ea58ae40835057e29148d 60958f4308b82b7e525e407149a4de411ed500e8 785deb2119b6b0a9d026beb3fa1a2987b8ece3de 895720db6c6edae69bb7f7b456f48e893bdea1de 8c3db967cf91924ae268d0b1a877a83289b77c52 ba64ac7670821a84c58429275f54babb92e96b57 c89efc179ac0ace15231a48ab8ea30427b3db8d0 d55f0234cba6050f03574950b0dcb0daf0700ce6 e5cb058b3d3bf12def33ec82662a9d69ef6c9fe6 e7e66ffc259ac042e8424424320cc93085dcbbb7 fec3106789c33f02fcfda2fafd64412fbf57b71d
+
+Package: apt-repo-clea
+Version: 0.1
+Architecture: all
+Maintainer: Serge Schneider <serge@raspberrypi.com>
+Installed-Size: 13
+Homepage: https://clea.ai/
+Priority: optional
+Section: misc
+Filename: pool/main/a/apt-repo-clea/apt-repo-clea_0.1_all.deb
+Size: 3264
+SHA512: 3c61c6055112d7f05cb02e597c05a064b7e3ada0cffb9900e446d8f72724103eff20ee284b8a54dd8e65e374e6d3a81366f4904df64f874b836346cead14b217
+SHA256: b91a9662477306dc62a70ec3c6d46e24f369afaaa678a93b3dec9d6246dac545
+SHA1: 375a22edbf71ca0494704dd9bc5456f34965735f
+MD5sum: 6748379ec5cbcb5aa189958f8f022d7e
+Description: Apt repo for SECO's Clea software suite
+ Clea is SECO’s comprehensive software suite​ for building IoT solutions that
+ harness field data.
+
+Package: arandr
+Version: 0.1.11-1+rpt26
+Architecture: all
+Maintainer: Christian M. Amsüss <chrysn@fsfe.org>
+Installed-Size: 388
+Depends: python3:any, x11-xserver-utils, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, edid-decode, raspi-config (>= 20220301), wlr-randr, libinput-tools
+Homepage: http://christian.amsuess.com/tools/arandr/
+Priority: optional
+Section: x11
+Filename: pool/main/a/arandr/arandr_0.1.11-1+rpt26_all.deb
+Size: 73572
+SHA256: f2f18ee3ca1f51706ebe33f705b38d7accd55e2161912eaf98383c72d0591e6e
+SHA1: 17540e0503cf94c3f10e55833378ffc4f96721ed
+MD5sum: 70c088e0b6c09bfc77c71d4b6f104d5e
+Description: Simple visual front end for XRandR
+ ARandR is a visual front end for XRandR, which provides full control over the
+ relative positioning and rotation of monitors, as well as saving and loading
+ to/from shell scripts.
+
+Package: arch-test
+Version: 0.20-1+rpt1
+Architecture: all
+Maintainer: Adam Borowski <kilobyte@angband.pl>
+Installed-Size: 243
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Filename: pool/main/a/arch-test/arch-test_0.20-1+rpt1_all.deb
+Size: 12484
+SHA256: 060a0d43b99fd03156a52bb07983ccf7f22a81bcb7d28a2cba8fe3188f6c49d1
+SHA1: 551c812eb963f277e779b6a57edd3ae5802b288a
+MD5sum: 2d652c59b9c2e0d6f0360e843fa9ba45
+Description: detect architectures supported by your machine/kernel
+ This package lets you enumerate architectures that your kernel can run.
+ The check is for the ability to run machine code and supporting appropriate
+ syscall ABI -- you may need to install userland libraries in a chroot,
+ container or via multiarch to actually execute non-static binaries of such
+ architectures.
+ .
+ Also provided is "elf-arch", a tool to determine the architecture of an ELF
+ binary (program or library).
+ .
+ Architectures detected by this version of arch-test are:
+  * amd64, i386, x32
+  * mips, mipsel, mips64, mips64el
+  * arm, armel, armhf, arm64, arm64ilp32
+  * powerpc, ppc64, ppc64el, powerpcspe
+  * m68k
+  * sh4
+  * s390x
+  * sparc, sparc64
+  * illumos-amd64
+  * win32, win64
+  * kfreebsd-amd64, kfreebsd-i386
+  * alpha
+  * hppa
+  * ia64
+  * riscv64
+  * arc
+
+Package: at-spi2-common
+Source: at-spi2-core
+Version: 2.50.0-1~bpo12+rpt1
+Architecture: all
+Maintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>
+Installed-Size: 1321
+Breaks: at-spi2-core (<< 2.46.0-2~)
+Replaces: at-spi2-core (<< 2.46.0-2~)
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/Accessibility
+Priority: optional
+Section: misc
+Filename: pool/main/a/at-spi2-core/at-spi2-common_2.50.0-1~bpo12+rpt1_all.deb
+Size: 163660
+SHA256: 4786b5e6dfbe596f43734b41d4977af9313fb276c84236a844db5d14c693fc13
+SHA1: db8d8d06e61bd20ee7519cfccbb2cf1b66a4e2a6
+MD5sum: ee8221289799bbd763f5aeb7491aaa94
+Description: Assistive Technology Service Provider Interface (common files)
+ This package contains the common resource files of GNOME Accessibility.
+
+Package: at-spi2-core
+Version: 2.50.0-1~bpo12+rpt1
+Architecture: armhf
+Maintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>
+Installed-Size: 182
+Depends: libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.67.4), libsystemd0, libx11-6, libxtst6, at-spi2-common, gsettings-desktop-schemas
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/Accessibility
+Priority: optional
+Section: misc
+Filename: pool/main/a/at-spi2-core/at-spi2-core_2.50.0-1~bpo12+rpt1_armhf.deb
+Size: 52932
+SHA256: 043a57c4aa51d1639c6c5344e43d8dad9be01e03ec0fe9c77eeba2abe9fd4c43
+SHA1: eb09013ecdf9c65f3b180aedc30a2a423a2518a7
+MD5sum: 09b624f0eadd3f794018e006416a0ade
+Description: Assistive Technology Service Provider Interface (D-Bus core)
+ This package contains the core components of GNOME Accessibility.
+
+Package: at-spi2-core-dbgsym
+Source: at-spi2-core
+Version: 2.50.0-1~bpo12+rpt1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>
+Installed-Size: 141
+Depends: at-spi2-core (= 2.50.0-1~bpo12+rpt1)
+Priority: optional
+Section: debug
+Filename: pool/main/a/at-spi2-core/at-spi2-core-dbgsym_2.50.0-1~bpo12+rpt1_armhf.deb
+Size: 108260
+SHA256: 652f241c0244f3e97b8b2275e895b24e015a445a7f8e4fa7b5f40c1b453c8fd2
+SHA1: 54a4f7fd6b72fffb5749a462e953a2b8da56af4a
+MD5sum: 5dc1f9125c61bf06510752a51eb056e2
+Description: debug symbols for at-spi2-core
+Build-Ids: 72d8136684be85500abea1aca8f994d517454aaf bcdc67a00ac82ad4ecb3320da4cb05f7a257aff4
+
+Package: at-spi2-doc
+Source: at-spi2-core
+Version: 2.50.0-1~bpo12+rpt1
+Architecture: all
+Maintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>
+Installed-Size: 3290
+Suggests: devhelp
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/Accessibility
+Priority: optional
+Section: doc
+Filename: pool/main/a/at-spi2-core/at-spi2-doc_2.50.0-1~bpo12+rpt1_all.deb
+Size: 183648
+SHA256: cfbc424103871bf6c3016e33a34e224f35374a97b391c30222a0ada88d304649
+SHA1: d30a458ab7d8f42cb033a6b673461d9fb0939daf
+MD5sum: 72e354df408488dd5a0acb3946c5caa7
+Description: Assistive Technology Service Provider Interface (Documentation)
+ This package contains documentation for the at-spi2 interface.
+
+Package: autotouch
+Version: 0.1
+Architecture: all
+Maintainer: Simon Long <simon@raspberrypi.com>
+Installed-Size: 17
+Depends: xmlstarlet
+Homepage: http://raspberrypi.org/
+Priority: optional
+Section: admin
+Filename: pool/main/a/autotouch/autotouch_0.1_all.deb
+Size: 2724
+SHA512: 5c5af3fb4376e01764a8ae714106f9169cc7bed46aa92f876b423eb25989c3d43ad1c0d303e4f72be2d47052c7e8148dc89b25c76c4d25028e8eeb3e0db6e635
+SHA256: 2b0b9c3825585b10b771a6e1da3d6cf5fe4c5994f227e1e6f4ee4f08b64e9432
+SHA1: c7141a994f270a7924ed9176531bbc35dca27393
+MD5sum: 58d9e7771a5006998688540a4fe50087
+Description: Automatic touch screen association for labwc
+ Runs at desktop launch; checks if a single display and touch
+ screen device are found and automatically associates them
+ for labwc if so.
+
+Package: awf
+Version: 1.3.2+rpt4
+Architecture: armhf
+Maintainer: Valère Monseur (valr) <valere.monseur@ymail.com>
+Installed-Size: 125
+Depends: libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.5.8), libgtk2.0-0 (>= 2.24.0)
+Homepage: https://github.com/valr/awf
+Priority: extra
+Section: x11
+Filename: pool/main/a/awf/awf_1.3.2+rpt4_armhf.deb
+Size: 29836
+SHA256: 92ff8c997050f04dbd9ea891c41043fe3b29aef63044ff30319664849f74dd3b
+SHA1: 207326cad5f72cb6e20295f9ebb350e9c23b4423
+MD5sum: 17d3440980d4ce6a0e0329f233f349d4
+Description: A theme preview application for gtk2 and gtk3.
+ It displays the various widget types provided by gtk2/gtk3 in a single
+ window allowing to see the visual effect of the applied theme.
+
+Package: awf-dbgsym
+Source: awf
+Version: 1.3.2+rpt4
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Valère Monseur (valr) <valere.monseur@ymail.com>
+Installed-Size: 123
+Depends: awf (= 1.3.2+rpt4)
+Priority: optional
+Section: debug
+Filename: pool/main/a/awf/awf-dbgsym_1.3.2+rpt4_armhf.deb
+Size: 93120
+SHA256: 568c200fd7b4829de975915dfc4ce8c21a243368e6b1bffddc43787277337259
+SHA1: d51afb430c56bb671d27593875a7ba9d5520a761
+MD5sum: 13982fb7351c3d0eca005003f9604aec
+Description: debug symbols for awf
+Build-Ids: 0a5f8e9d80a4d5607341b86fec322f56c10bce2a 192eb32186e948ad404f512e10c13f71b627455c
+
+Package: bdf2psf
+Source: console-setup
+Version: 1.221rpt1
+Architecture: all
+Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Installed-Size: 181
+Depends: perl
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Filename: pool/main/c/console-setup/bdf2psf_1.221rpt1_all.deb
+Size: 28660
+SHA256: 05b3ce6b8691fc85dccc44fa9bdef0c2ab6090e89215e5e290767cb36216a78a
+SHA1: 703d0bc199c49995b1d655799f9ef21362c6acd4
+MD5sum: a8329282ced3f240ccd3889ffbbd3810
+Description: font converter to generate console fonts from BDF source fonts
+ This package provides a command-line converter that can be used in
+ scripts to build console fonts from BDF sources automatically. The
+ converter comes with a collection of font encodings that cover many
+ of the world's languages. The output font can use a different
+ character encoding from the input. When the source font does not
+ define a glyph for a particular symbol in the encoding table, that
+ glyph position in the console font is not wasted but used for another
+ symbol.
+ .
+ When deciding about the position in the font for a particular glyph,
+ the converter takes into account that in text video modes the video
+ adapter copies the eighth column of the glyph matrix of symbols
+ positioned in the pseudographic area to the ninth column. In order to
+ create fonts for text video modes, the width of the glyph matrix of
+ the source BDF font should be seven, eight, or nine pixels; otherwise the
+ converter creates fonts suitable for framebuffer only.
+
+Package: bless
+Version: 0.6.3-1+rpt1
+Architecture: all
+Maintainer: Debian CLI Applications Team <pkg-cli-apps-team@lists.alioth.debian.org>
+Installed-Size: 919
+Depends: mono-runtime (>= 3.0~), libc6 (>= 2.36) | libc6.1 (>= 2.36) | libc0.1 (>= 2.36), libfontconfig1 (>= 2.13), libglib2.0-cil (>= 2.12.40), libgtk2.0-cil (>= 2.12.40), libmono-corlib4.5-cil (>= 5.18.0.240), libmono-posix4.0-cil (>= 4.6.1.3), libmono-system-xml4.0-cil (>= 4.6.1.3), libmono-system4.0-cil (>= 5.18.0.240)
+Homepage: https://github.com/afrantzis/bless
+Priority: optional
+Section: editors
+Filename: pool/main/b/bless/bless_0.6.3-1+rpt1_all.deb
+Size: 473260
+SHA256: ad380d59adb8e3b3123df168bc70b107e9c91c88aa8565cfdb4459169ff80a20
+SHA1: eb1a7bb1f1f7dbebceb0a7b421028340226157fd
+MD5sum: d17e432276a489d319b8885d3ec15e49
+Description: Full featured hexadecimal editor
+ Bless is a binary (hex) editor, a program that enables you to edit files
+ as a sequence of bytes written for the GNOME Desktop. Main features are:
+ .
+   * Efficient editing of large data files.
+   * Multilevel undo - redo operations.
+   * Customizable data views.
+   * Fast data rendering on screen.
+   * Multiple Tabs.
+   * Fast Find and Replace operations.
+   * Conversion Table.
+   * Advanced Copy/Paste capabilities.
+   * Multi-threaded search and save operations.
+   * Export to text and html (others with plugins).
+   * Extensibility with Plugins.
+
+Package: bluej-unbundled
+Installed-Size: 21648
+Maintainer: BlueJ Team <bluej-support@bluej.org>
+Architecture: all
+Replaces: bluej (<< 5.0.0)
+Breaks: bluej (<< 5.0.0)
+Version: 5.0.3
+Depends: openjdk-11-jdk (>= 11) | openjdk-17-jdk (>= 17), openjfx (>= 11)
+Priority: extra
+Section: Programming
+Filename: pool/main/b/bluej-unbundled/bluej-unbundled_5.0.3_all.deb
+Size: 13665056
+SHA256: 719094522c63912d972eb4c2cdbc644865061693dba395ede3830613769e1337
+SHA1: 840e92ffadfb4ca456e2f5ca6653ff4cb44ca4ef
+MD5sum: eedf13c84f229383f9c03cf008f2f1aa
+Description: A simple but powerful Java IDE.
+  Go to <bluej.org> for more details.
+
+Package: bluetooth
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: all
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 68
+Depends: bluez
+Suggests: bluez-cups, bluez-obexd, bluez-meshd
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluetooth_5.66-1+rpt1+deb12u2_all.deb
+Size: 39688
+SHA512: 3846c4a59d3912e94497f47ac104770891d63b17a6bed04099e996a40ad2f4dbc54ad7f878badfe2d6ebad7041bcb37741a93d02786af626d7c4264486aa65df
+SHA256: eebe26b52d7194b74b7a51f39637eb1ae51d6b67a0f43f062f5aefb8d6411f21
+SHA1: 4e1ef2b96d49d3516747c3f6780c02be012f893c
+MD5sum: 25285a8c0a7b99a56edaabd2403795af
+Description: Bluetooth support (metapackage)
+ This package provides all of the different plugins supported
+ by the Bluez bluetooth stack.
+
+Package: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 3156
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: libasound2 (>= 1.0.17), libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libdw1 (>= 0.127), libglib2.0-0 (>= 2.31.8), libreadline8 (>= 6.0), libudev1 (>= 196), kmod, udev, lsb-base, default-dbus-system-bus | dbus-system-bus
+Suggests: pulseaudio-module-bluetooth
+Conflicts: bluez-audio (<= 3.36-3), bluez-utils (<= 3.36-3)
+Breaks: udev (<< 170-1)
+Replaces: bluez-audio (<= 3.36-3), bluez-input, bluez-network, bluez-serial, bluez-utils (<= 3.36-3), udev (<< 170-1)
+Multi-Arch: foreign
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 1345536
+SHA512: 9bda4999f3e35c791dd77afae4f34ae44d18e6f07322b84c4f8487ade5a67e950ee08bd85add00196aeeb60b9b5b7d24da4cd7b92b5386ab738aab59d55c6bfb
+SHA256: 6dc61c0be7054f3820aba340fad2024f8b100106ffedec2516a084ff16868f91
+SHA1: ec05c51a3050d19689690f480f19d46cd463dacd
+MD5sum: 5db9cb03d65a3b1035a473d6a1f104fc
+Description: Bluetooth tools and daemons
+ This package contains tools and system daemons for using Bluetooth devices.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-cups
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 103
+Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.12.0), cups
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-cups_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 57246
+SHA512: d226586029b21d82206d46e2565ae7cdcd2034bc5cebe8d9c0cb50abb3faa2cb31daf11c0572f31ad6d34a9e4fb718c48d985de4f264068584d68ce87dae3a9d
+SHA256: 23911ed78aa6465a8f312c08eb5b808abbb6c4100de6a53b71f5f6a4fbf640dd
+SHA1: 8d748d02fb77793f11bb23f97dcd1fa25970cece
+MD5sum: 0fea53a901435bb17f6ab30b0181ce51
+Description: Bluetooth printer driver for CUPS
+ This package contains a driver to let CUPS print to Bluetooth-connected
+ printers.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-cups-dbgsym
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 153
+Depends: bluez-cups (= 5.66-1+rpt1+deb12u2)
+Priority: optional
+Section: debug
+Filename: pool/main/b/bluez/bluez-cups-dbgsym_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 82308
+SHA512: 9a0f8fc96350120e7acb2fbebffa536a948a5001cde044d44ff4a840eee0e0193f5f094c103122506b8bba0265e82be66784537b5bfa20d72c7f2945aa585ff8
+SHA256: b9ad4f0fbb7efc35b8f7d2507d6b0487cc5581b4a0ff4a57172ebe70547dbdae
+SHA1: ef1a8d0d0f47c47a52db6dc30b0be596b2e1bc11
+MD5sum: dc1307b38d19fedce9f942484ca8fd41
+Description: debug symbols for bluez-cups
+Build-Ids: 37a6251af135f698fffb9a757895975db178bcab
+
+Package: bluez-dbgsym
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 5944
+Depends: bluez (= 5.66-1+rpt1+deb12u2)
+Priority: optional
+Section: debug
+Filename: pool/main/b/bluez/bluez-dbgsym_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 4253394
+SHA512: e6e5a9a8a673d3eaa2db39639b59f3f62cbc36c62b96cd60ab79e75d526e47da02a8a54fd99f9ce6b9d2685b7aca82fcdf3afc582bd28df2525a28d713575d60
+SHA256: 66c299e01e7d9d6cbb03b15a7c801ab3183dbb6e35e33639d402db2c0b708794
+SHA1: 6ab8b8e1024c688e050ebbbe7deae38d4c9af7bb
+MD5sum: 953135be956fbc25b68946f484821b04
+Description: debug symbols for bluez
+Build-Ids: 015ad05e9f812e24b66859e9c299e6f2d3614ab6 06819fcd47f4546c32f3de41ca35758ca11faa91 131f24a501dedc8652fc5fb8d4415e05033ef176 271badacdbf4be06778167d9f445966edb1ac0db 39254dfd154cab3a5db2745c4fbb0518929615c6 3e1dee5daf17a29aa3c0389ee741f893fc287673 3ffea4f9e95f39b83c2b87c5b911594bff0cc348 45f670f052ce08e93e187fdd0b8ccb213340f98b 4681b49162b8ace71f55fe16877c01798b900765 4710c6bf7300cf14cdc52270e782270b23a1cfd6 4f54835d9a2fce2f0e7221f0e10b5f8984929e32 5e92e58f494e97bf89c9828303595c9270c83637 69a6c0591b0566bdd3c858cf86ec55382103fee9 7b7e086dac8d503aec5bbae1c7fe537b1fd6c534 81d8a7c7b70a9203f6b02ee932ebd59f27159d43 8204632937941b82f2d9e25b2082552d511bbbbc 938ce14442880552383aeca0404a0d8dadf919f5 9b79c17e443bd8ff9f14a834a8558ef34db1a229 aa6bc9cedede624a1a6cdc0efcf845177230062c baa54536280ab468b5d1abf7ef0887042ed2ab3a
+
+Package: bluez-firmware
+Version: 1.2-9+rpt3
+Architecture: all
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 461
+Priority: optional
+Section: non-free-firmware/kernel
+Filename: pool/main/b/bluez-firmware/bluez-firmware_1.2-9+rpt3_all.deb
+Size: 208284
+SHA256: 88714ad5c8597f688084cc11c0a30c980e5d5f923a1eb069fa9e43ab1435fa2d
+SHA1: 3f2985de50ddd043f45eeaa5045d3a21fb036d39
+MD5sum: 453b4db0668bce3e6320d1e9e6bda8fd
+Description: Firmware for Bluetooth devices
+ This firmware is required for operation of Bluetooth dongles based on
+ the Broadcom BCM203x and Raspberry Pi chipset.
+
+Package: bluez-hcidump
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 389
+Depends: libc6 (>= 2.34)
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-hcidump_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 173056
+SHA512: f74d11a3046c9ea78a5b397b7f12e5f3042772b8f468019397fde2e9c9c56973aa4f3f6ce4a0ecc3bb361eabc2876bc47687d9f2879ef37177c5c9aa69da6192
+SHA256: 1931ccad086ea4919c7017f3a11ef7714adbb17697d03cc09770f8cf5fd82b57
+SHA1: b40eafafc344d3a169a54b1348d91d37ed762dbf
+MD5sum: 7d75661336591d82956312d6e1929c81
+Description: Analyses Bluetooth HCI packets
+ The hcidump utility allows the monitoring of Bluetooth activity.
+ It provides a disassembly of the Bluetooth traffic and can display
+ packets from higher level protocols such as RFCOMM, SDP and BNEP.
+ .
+ This was the software that is independent as bluez-hcidump, but this has been
+ integrated into BlueZ from BlueZ 5.0.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-hcidump-dbgsym
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 474
+Depends: bluez-hcidump (= 5.66-1+rpt1+deb12u2)
+Priority: optional
+Section: debug
+Filename: pool/main/b/bluez/bluez-hcidump-dbgsym_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 376868
+SHA512: 4a2d53d67cc9241cea955aa926ccd0c39a08daf562fe3ca00f465a241f94514bcdb6b87a0b5cfe184d575f923568dfc356e3bef3851175942b5afb8f0a8c9932
+SHA256: 2afe89a44b16fb2a7d43905920ae1a965740875b7d3f4a3dbeb48e75eb4ece4f
+SHA1: 36d29a1adfd5a83ca679b4c5061455090d59f415
+MD5sum: d54e77d62dcf6fd7161dfaab759b0db8
+Description: debug symbols for bluez-hcidump
+Build-Ids: 3ed2ab6cd13c93ca23e5ef7c2ef71b4c528f6d0b
+
+Package: bluez-meshd
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 621
+Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libell0 (>= 0.40), libglib2.0-0 (>= 2.28.0), libjson-c5 (>= 0.15), libreadline8 (>= 6.0)
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-meshd_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 304722
+SHA512: f3a7c9e4ed922bc5cfc024587aea37e6b4db4dcb1292f13cd7b7e6f657b493ab43a0057e41773fa5df41772ae658fefa46bb5e82cdfd1b239650a71041a6e118
+SHA256: 299f616a47555abae258c8abeba303d7903f1ce9a29b4ab67a381f8f1003ec02
+SHA1: 5ea29e33da400f9c3d238bbd7668e37e81f99686
+MD5sum: 29620e3f27225e28daf4545b595b9bd9
+Description: bluetooth mesh daemon
+ The Bluetooth Mesh network is a new Bluetooth feature that extends "Bluetooth
+ Low Energy (BLE)".
+ .
+ This package provides daemon (meshd) and tools that provide Bluetooth mesh
+ functionality.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-meshd-dbgsym
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 1153
+Depends: bluez-meshd (= 5.66-1+rpt1+deb12u2)
+Priority: optional
+Section: debug
+Filename: pool/main/b/bluez/bluez-meshd-dbgsym_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 909886
+SHA512: cb2089621eebdc7806421f63cc9afcd6c8579427cec089337da684b1cf33277cdb708f847236f5204cd55bf7bb667047ce84bf62b82cefd46aee8dc2edbb4291
+SHA256: 6a4ff54b70a9d77df36c7cbefa1d3dc5da2ddb69d6fb0107eea0760003e761fb
+SHA1: 2327a9f338645e15e7d188f44b5ced918d4ca225
+MD5sum: b5af963519d91feb440570925d6e79e6
+Description: debug symbols for bluez-meshd
+Build-Ids: 05929320af09e65ea25b0e32443ee65fb7fb42c9 1a676902a9e20735b9d766d093eca5e6800a00d5 4e635842ac09e51d6419f547f4698de4d75822b2 f8c7f61986b8bbccd583bc6586611ca50d2a7876
+
+Package: bluez-obexd
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 584
+Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.35.9), libical3 (>= 3.0.0), init-system-helpers (>= 1.52)
+Recommends: dbus-user-session
+Conflicts: obexd-client, obexd-server
+Replaces: obexd-client, obexd-server
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-obexd_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 258790
+SHA512: c5b94c70825966f946db013bf3c4cf85354b503ceaae7f18d95caec130158de93c0249ecdddbf803b5917b4ecb08b86f319ddd22f9c506c749d70f33c11bcb5b
+SHA256: a940e0bdd47458a3b905e4c5d68455e35fa5714c741b49c5d02a5f3b154080ce
+SHA1: dc00f73e92770d269ec64d097cdf4a7386bf8f72
+MD5sum: fdea49333e8c93fe83fbd3de788c039c
+Description: bluez obex daemon
+ This package contains a OBEX(OBject EXchange) daemon.
+ .
+ OBEX is communication protocol to facilitate the exchange of the binary
+ object between the devices.
+ .
+ This was the software that is independent as obexd, but this has been
+ integrated into BlueZ from BlueZ 5.0.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-obexd-dbgsym
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 815
+Depends: bluez-obexd (= 5.66-1+rpt1+deb12u2)
+Priority: optional
+Section: debug
+Filename: pool/main/b/bluez/bluez-obexd-dbgsym_5.66-1+rpt1+deb12u2_armhf.deb
+Size: 576316
+SHA512: dd91536a13d5bc663267724956bfed05727d24c1ec70c665d63c10e7d956761bab511dc06fb276bf83feab27d28adaa09804caeaec4b84953329992160347077
+SHA256: 8b8b8396cbdffe5384658292e4bf70600a65162c54b95e58a87af6bbefd572f5
+SHA1: 5c820a6895cdb30687aff9c6a5217c8f30c087ae
+MD5sum: 2eb0d27309f1008d0253bb6434afefb8
+Description: debug symbols for bluez-obexd
+Build-Ids: d08be47f615f739b191abf3996fa466ea38883cb
+
+Package: bluez-source
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: all
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 86512
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-source_5.66-1+rpt1+deb12u2_all.deb
+Size: 88527228
+SHA512: 554836610fcc6aada988fd4578b13c78eae75b48243e8e6946358877c218c3fb15772164dc5a41f139b08d61a33543f8c52bbeae592c3047d5abf8ae61a7bb62
+SHA256: 414fe74817735eb3fb117c406fcd6dc10d820449578788d452fffa00d9079c76
+SHA1: 9cbfba3ec4c3bd8a0c84c11f4683328a595ce966
+MD5sum: ba2cb50d484f50cfb61ddbb3256f1555
+Description: Source code for the BlueZ Linux Bluetooth stack
+ This package contains the sources and patches which are needed
+ to build bluez.
+ .
+ BlueZ is the official Linux Bluetooth protocol stack. It is an Open Source
+ project distributed under GNU General Public License (GPL).
+
+Package: bluez-test-scripts
+Source: bluez
+Version: 5.66-1+rpt1+deb12u2
+Architecture: all
+Maintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>
+Installed-Size: 312
+Homepage: http://www.bluez.org
+Priority: optional
+Section: admin
+Filename: pool/main/b/bluez/bluez-test-scripts_5.66-1+rpt1+deb12u2_all.deb
+Size: 83812
+SHA512: 81491c16ad11fb732ad2a096a597fecaf20c7e4548e814fad53b7a556a28a0f70d295e43589fac12329ae2c2e19a8a080e1294b32547dab6d2ae4e8a8283c7e1
+SHA256: a8bbce2c7091c9297ae0b0f323f3b7996356239733e37aeca877057d549ad3c3
+SHA1:
